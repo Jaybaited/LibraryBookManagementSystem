@@ -1,0 +1,722 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|c:\\users\\63995\\source\\repos\\librarybookmanager\\librarybookmanager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addbooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userviewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userviewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\loadingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\loadingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\issuebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\issuebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\issuebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\issuebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userviewbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userviewbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainuserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\borrowrequest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\borrowrequest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userviewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userviewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\bookdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\returnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\returnbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\returnbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\loadingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\loadingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\userlist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\userlist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainuserform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainuserform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\issuebook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\issuebook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\signupform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\signupform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\addstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\addstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\viewbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\viewbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\mainadminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\mainadminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|C:\\Users\\63995\\source\\repos\\LibraryBookManager\\librarybookmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AF3F807-3811-41D2-9A79-A2FD39793185}|LibraryBookManager\\LibraryBookManager.csproj|solutionrelative:librarybookmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.cs",
+              "RelativeToolTip": "LibraryBookManager\\LoginForm.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAQwIYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T09:42:08.35Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T09:36:24.097Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAUwMQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:42:43.599Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainAdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainAdminForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.cs",
+              "RelativeToolTip": "LibraryBookManager\\MainAdminForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwDkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T16:31:47.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddBooks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddBooks.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddBooks.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddBooks.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\AddBooks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T03:02:08.559Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainAdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainAdminForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\MainAdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T13:24:18.052Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserViewBook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserViewBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\UserViewBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T01:16:41.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserList.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserList.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.cs",
+              "RelativeToolTip": "LibraryBookManager\\UserList.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:47:45.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SignUpForm.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\SignUpForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.cs",
+              "RelativeToolTip": "LibraryBookManager\\SignUpForm.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAuwFwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T16:05:17.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReturnBook.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ReturnBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.cs",
+              "RelativeToolTip": "LibraryBookManager\\ReturnBook.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T13:50:55.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainUserForm.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainUserForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.cs",
+              "RelativeToolTip": "LibraryBookManager\\MainUserForm.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:23:06.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoadingForm.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoadingForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\LoadingForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoadingForm.cs",
+              "RelativeToolTip": "LibraryBookManager\\LoadingForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T14:24:38.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IssueBook.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\IssueBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.cs",
+              "RelativeToolTip": "LibraryBookManager\\IssueBook.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T17:17:48.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BorrowRequest.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\BorrowRequest.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.cs",
+              "RelativeToolTip": "LibraryBookManager\\BorrowRequest.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwDcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T01:44:10.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookDetails.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BookDetails.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\BookDetails.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BookDetails.cs",
+              "RelativeToolTip": "LibraryBookManager\\BookDetails.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T19:31:04.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AddStudent.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddStudent.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.cs",
+              "RelativeToolTip": "LibraryBookManager\\AddStudent.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowBEAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T14:46:14.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddRole.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddRole.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddRole.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddRole.cs",
+              "RelativeToolTip": "LibraryBookManager\\AddRole.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwFQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:40:07.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddRole.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddRole.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddRole.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddRole.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\AddRole.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:20:07.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IssueBook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\IssueBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\IssueBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T17:09:14.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BorrowRequest.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\BorrowRequest.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\BorrowRequest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T01:42:53.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserViewBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserViewBook.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\UserViewBook.Designer.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAUwLwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T02:26:55.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainUserForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainUserForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\MainUserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:22:54.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BorrowRequest.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\BorrowRequest.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BorrowRequest.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\BorrowRequest.Designer.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAArwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T02:58:09.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserViewBook.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserViewBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserViewBook.cs",
+              "RelativeToolTip": "LibraryBookManager\\UserViewBook.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T01:24:13.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ViewBook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\ViewBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T06:46:36.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BookDetails.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\BookDetails.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\BookDetails.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\BookDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T19:12:08.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserList.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\UserList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:45:09.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewStudent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewStudent.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\ViewStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T15:13:36.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SignUpForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\SignUpForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\SignUpForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T15:44:54.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReturnBook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ReturnBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\ReturnBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T18:20:46.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ReturnBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ReturnBook.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ReturnBook.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\ReturnBook.Designer.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAUwPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T13:58:40.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoadingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoadingForm.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\LoadingForm.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\LoadingForm.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\LoadingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T14:13:52.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddStudent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddStudent.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.cs [Design]",
+              "RelativeToolTip": "LibraryBookManager\\AddStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T09:29:00.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserList.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\UserList.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\UserList.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\UserList.Designer.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAUwFsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:53:25.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MainUserForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainUserForm.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainUserForm.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\MainUserForm.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAUwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T00:24:41.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ViewBook.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewBook.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.cs",
+              "RelativeToolTip": "LibraryBookManager\\ViewBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T08:02:50.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ViewStudent.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewStudent.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.cs",
+              "RelativeToolTip": "LibraryBookManager\\ViewStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T18:24:18.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IssueBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\IssueBook.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\IssueBook.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\IssueBook.Designer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T17:17:59.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SignUpForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\SignUpForm.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\SignUpForm.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\SignUpForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T18:59:18.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ViewStudent.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewStudent.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewStudent.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\ViewStudent.Designer.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAiwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T11:22:15.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AddStudent.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\AddStudent.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\AddStudent.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\AddStudent.Designer.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAADgv8kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T21:14:10.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ViewBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\ViewBook.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\ViewBook.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\ViewBook.Designer.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAswLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T14:48:18.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MainAdminForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\MainAdminForm.Designer.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\MainAdminForm.Designer.cs",
+              "RelativeToolTip": "LibraryBookManager\\MainAdminForm.Designer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAhwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T03:00:07.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryBookManager\\Program.cs",
+              "ToolTip": "C:\\Users\\63995\\source\\repos\\LibraryBookManager\\LibraryBookManager\\Program.cs",
+              "RelativeToolTip": "LibraryBookManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T14:53:24.031Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
